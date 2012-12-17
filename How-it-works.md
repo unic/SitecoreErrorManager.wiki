@@ -1,6 +1,6 @@
 For each status code (403, 404, 500), there is a custom aspx page in _/sitecore modules/web/error manager/_. In the configuration, the error pages for _ItemNotFound_ (404), _LayoutNotFound_ (500) and _NoAccess_ (403) are overridden to point to the custom error pages. The custom error page afterwards tries to resolve what to display to the user. The process is described as follow:
 
-1. Resolve the current `SiteContext` and the current language based on the current raw url.
+1. Resolve the current `SiteContext` and the current `Language` based on the current raw url.
 2. Check if there is an item in Sitecore under the current site in the current language (is also checks the available languages configuration, see chapter _Available languages_).
    - If no valid item is available, check if there is a valid item in the site's default language.
    - If no valid item is available, take the configured static file (Sitecore default error page).
