@@ -2,3 +2,6 @@ The main purpose of the Sitecore Error Manager is to show friendly error message
 
 ## Table of contents
 * [Introduction](wiki/Introduction)
+* [How it works](wiki/How it works)
+* [Installation](wiki/Installation)
+* [Configuration](wiki/Configuration)
