@@ -167,7 +167,7 @@ Sitecore only handles not found, access denied and layout not found errors. If y
 </system.webServer>
 ```
 
-You can configure all kind of error pages. Please see [HTTP Errors](http://www.iis.net/ConfigReference/system.webServer/httpErrors) for more informations. If you need to create new status code pages in the Error Manager, please consider chapter _How it works_.
+You can configure all kind of error pages. Please see [HTTP Errors](http://www.iis.net/ConfigReference/system.webServer/httpErrors) for more informations. If you need to create new status code pages in the Error Manager, please consider section_How it works_.
 
 ## Global 500 errors
 You may also want to display a friendly error message, if there was an error somewhere in your code. You could make use of the method _Application_Error_ in _Global.asax_ (http://msdn.microsoft.com/library/24395wz3.aspx). You need to set the status code to 500 in this method. Please note that this only works, if you have configured the 500 status code with the Error Manager (see section _Configure other (sub-)status codes)_. Please also note that this can only work if the error does not appear on the configured _500.aspx_, otherwise you'll get an endless loop.
