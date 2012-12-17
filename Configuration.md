@@ -2,7 +2,7 @@ There are several required and optional configuration for the Error Manager.
 
 ## Global configuration file
 
-Most of the options from the Error Manager can be configured in the delivered configfile in the _Include_ folder of the _App_Config_. The file contains the following configuration in the <i>&lt;settings&gt;</i> node:
+Most of the options from the Error Manager can be configured in the delivered configfile in the _Include_ folder of the _App_Config_. The file contains the following configuration in the `<settings>` node:
 
 <table>
 <tr>
