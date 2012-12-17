@@ -81,7 +81,7 @@ If you have Sitecore Analytics (OMS or DMS) installed, you have to enable tracki
 You may need to create new actions, for more informations please see [Engagement Analytics Configuration Reference](http://sdn.sitecore.net/Reference/Sitecore%206/Engagement%20Analytics%20Configuration%20Reference.aspx), chapter _How to Register an Engagement Analytics Page Event_.
 
 ## Available languages
-In a multisite environment, you may have different sites with different languages. I.e. the country site for France have the languages *fr* and *en*, while the country site for USA only have *en*. The Error Manager always checks for a valid item in a valid language. Because we are always in the context of a `site` configuration, we may have different valid languages. Therefore, you can extend your `site` configuration node with an attribute _availableLanguages_. This attribute contains a comma-separated string with language item names, which are available in the coresponding site. Your configuration for France and USA could look like the following example:
+In a multisite environment, you may have different sites with different languages. I.e. the country site for France have the languages *fr* and *en*, while the country site for USA only have *en*. The Error Manager always checks for a valid item in a valid language. Because we are always in the context of a `<site>` configuration, we may have different valid languages. Therefore, you can extend your `<site>` configuration node with an attribute _availableLanguages_. This attribute contains a comma-separated string with language item names, which are available in the coresponding site. Your configuration for France and USA could look like the following example:
 
 ```XML
 <sites>
@@ -100,7 +100,7 @@ In a multisite environment, you may have different sites with different language
 If you want to allow all languages and only check if a version exists, you don't need to configure this attribute.
 
 ## Media Request Handler
-The _MediaRequestHandler_ is responsible to check wheter a media is available or not. Unfortunately, the default Sitecore implementation does not consider the requested language. If you would like to check if a media is available in the requested language (and has an available language in the current site) you must configure the custom _MediaRequestHandler_, which is part of the Error Manager. Because this configuration is not part of the `sitecore` configuration node, you have to adapt the following changes directly in your _web.config_ file:
+The _MediaRequestHandler_ is responsible to check wheter a media is available or not. Unfortunately, the default Sitecore implementation does not consider the requested language. If you would like to check if a media is available in the requested language (and has an available language in the current site) you must configure the custom _MediaRequestHandler_, which is part of the Error Manager. Because this configuration is not part of the `<sitecore>` configuration node, you have to adapt the following changes directly in your _web.config_ file:
 
 Change
 
