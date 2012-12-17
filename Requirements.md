@@ -1,3 +1,0 @@
-This module invokes local http requests with the same host name as the original client request, so the server needs access to it's own server url. I.e. if the current request is http://www.url.tld/lala, then the server must be able to make a local http request on http://www.url.tld too (if you do not have the server's hostname configured in a dns server, please make a hostfile entry on the server and map the host name to 127.0.0.1).
-
-If you would like to use the manual deployments (see chapter _Installation_) you need [MSBuild](http://msdn.microsoft.com/library/wea2sca5). The provided solution works with version 4.0.30319 of the .NET framework.
