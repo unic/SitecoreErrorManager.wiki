@@ -97,7 +97,7 @@ In a multisite environment, you may have different sites with different language
 </sites>
 ```
 
-If you want to allow all languages and only check if a version exists, you don't need to configure this attribute.
+If you want to allow all languages and only check if a version exists, you don't need to configure this attribute. With the querystring parameter "em_force=true" you can force to ignore the "availableLanguages"-check for this request.
 
 ## Media Request Handler
 The _MediaRequestHandler_ is responsible to check wheter a media is available or not. Unfortunately, the default Sitecore implementation does not consider the requested language. If you would like to check if a media is available in the requested language (and has an available language in the current site) you must configure the custom _MediaRequestHandler_, which is part of the Error Manager. Because this configuration is not part of the `<sitecore>` configuration node, you have to adapt the following changes directly in your _web.config_ file:
