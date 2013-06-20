@@ -23,3 +23,4 @@ The Error Manager is compiled against Sitecore 6.5.0 rev. 120706. The current ve
 
 * Sitecore 6.4.1
 * Sitecore 6.5.0
+* Sitecore 6.6.0
