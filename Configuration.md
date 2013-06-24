@@ -30,6 +30,10 @@ Most of the options from the Error Manager can be configured in the delivered co
   <td>If <i>true</i>, any ssl exception within the request of the error page will be ignored. Default value: <i>false</i>.</td>
 </tr>
 <tr>
+  <td valign="top"><i>ErrorManager.UseRootPath</i></td>
+  <td>If <i>true</i>, the relative path of the error items are located under Site.RootPath. If <i>false</i>, the items are located unter Site.StartPath (including the site's rootPath + startItem). Default value: <i>false</i></td>
+</tr>
+<tr>
   <td valign="top"><i>ItemNotFoundUrl</i></td>
   <td>The Sitecore default not found page. This must point the the custom <i>404.aspx</i> page.</td>
 </tr>
