@@ -31,7 +31,7 @@ Most of the options from the Error Manager can be configured in the delivered co
 </tr>
 <tr>
   <td valign="top"><i>ErrorManager.UseRootPath</i></td>
-  <td>If <i>true</i>, the relative path of the error items are located under Site.RootPath. If <i>false</i>, the items are located unter Site.StartPath (including the site's rootPath + startItem). Default value: <i>false</i></td>
+  <td>If <i>true</i>, the relative path of the error items (<i>ItemNotFoundUrl.Item</i>) are located under Site.RootPath. If <i>false</i>, the items are located under Site.StartPath (including the site's rootPath + startItem). Default value: <i>false</i></td>
 </tr>
 <tr>
   <td valign="top"><i>ItemNotFoundUrl</i></td>
