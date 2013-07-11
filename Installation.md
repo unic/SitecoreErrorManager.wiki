@@ -4,7 +4,7 @@ You can either install the Error Manager with a Sitecore package or manually. Ei
 You can install the Error Manager via _Installation Wizard_. You can get the latest package from the download section or the _Data_ folder. Please do not forget to configure the Error Manager after the installation to your needs (see "[Configuration] (Configuration)").
 
 ## Manually
-You can manually install the Error Manager with the provided Visual Studio 2010 solution. In the _build_ directory of the _Website_ project you'll find the MSBuild target _ModulToWeb_. This target is configured as post-build event. The target copies all needed files (configuration, ascx and binaries) into the path you've entered in the file _deploy.txt_ in the Website's root directory. Please copy the path to your Sitecore web root and put it on the first line of the _deploy.txt_ file. To install the Error Manager simply build the whole solution.
+You can manually install the Error Manager with the provided Visual Studio 2012 solution. In the _build_ directory of the _Website_ project you'll find the MSBuild target _ModulToWeb_. This target is configured as post-build event. The target copies all needed files (configuration, ascx and binaries) into the path you've entered in the file _deploy.txt_ in the Website's root directory. Please copy the path to your Sitecore web root and put it on the first line of the _deploy.txt_ file. To install the Error Manager simply build the whole solution.
 
 After the installation you should configure the Error Manager as described in "[Configuration] (Configuration)".
 
