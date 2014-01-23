@@ -1,5 +1,5 @@
-* [Home](wiki)
-* [Introduction](wiki/Introduction)
-* [How it works](wiki/How%20it%20works)
+* [Home](/)
+* [Introduction](/Introduction)
+* [How it works](/How it works)
 * [Installation](wiki/Installation)
 * [Configuration](wiki/Configuration)
