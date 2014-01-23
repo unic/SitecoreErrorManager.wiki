@@ -1,3 +1,4 @@
+* [Home](wiki)
 * [Introduction](wiki/Introduction)
 * [How it works](wiki/How it works)
 * [Installation](wiki/Installation)
