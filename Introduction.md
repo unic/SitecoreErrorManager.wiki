@@ -12,15 +12,7 @@ This module invokes local http requests with the same host name as the original 
 If you would like to use the manual deployments (see "[Installation] (Installation)") you need [MSBuild](http://msdn.microsoft.com/library/wea2sca5). The provided solution works with version 4.0.30319 of the .NET framework.
 
 ## Versioning
-The current version of the Error Manager is *6.5.1.0*.
-
-The version is splitted into two parts:
-* The first part is 6.5: This is the version of the Sitecore kernel, which is referenced in the Visual Studio solution. The Error Manager is compiled against this version.
-* The second part is 1.0: This is the current version of the Error Manager.
+As of Version 8.0, the module follows semantic versioning with <major>.<minor>.<patch> and the version number does not relate in any way to the supported Sitecore version.
 
 ## Supported and tested Versions
-The Error Manager is compiled against Sitecore 6.5.0 rev. 120706. The current version is tested with the following Sitecore versions:
-
-* Sitecore 6.4.1
-* Sitecore 6.5.0
-* Sitecore 6.6.0
+See [README.md](/unic/SitecoreErrorManager#supported-sitecore-versions) for latest support.
