@@ -1,5 +1,5 @@
 * [Home](/unic/SitecoreErrorManager/wiki)
 * [Introduction](/unic/SitecoreErrorManager/wiki/Introduction)
-* [How it works](/unic/SitecoreErrorManager/wiki/How it works)
+* [How it works](/unic/SitecoreErrorManager/wiki/How-it-works)
 * [Installation](/unic/SitecoreErrorManager/wiki/Installation)
 * [Configuration](/unic/SitecoreErrorManager/wiki/Configuration)
